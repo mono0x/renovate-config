@@ -5,6 +5,7 @@
     "github>mono0x/renovate-config:base"
   ],
   "minimumReleaseAge": "14 days",
+  "prHourlyLimit": 10,
   "packageRules": [
     {
       "matchUpdateTypes": [
@@ -15,7 +16,7 @@
         "pinDigest"
       ],
       "schedule": [
-        "* 4-7 1 * *"
+        "* 4-9 1 * *"
       ]
     },
     {
@@ -30,7 +31,7 @@
         "pinDigest"
       ],
       "schedule": [
-        "* 4-7 1 * *"
+        "* 4-9 1 * *"
       ]
     }
   ]
