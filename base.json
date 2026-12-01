@@ -4,8 +4,7 @@
   "extends": [
     "config:recommended",
     "security:gomodIndirectSecurityUpdates",
-    "github>mono0x/renovate-config:dprint-plugins",
-    "github>mono0x/renovate-config:hk-pkl"
+    "github>mono0x/renovate-config:dprint-plugins"
   ],
   "timezone": "Asia/Tokyo",
   "osvVulnerabilityAlerts": true,
@@ -76,16 +75,6 @@
     {
       "matchManagers": [
         "mise"
-      ],
-      "matchUpdateTypes": [
-        "patch"
-      ],
-      "groupName": "mise tools"
-    },
-    {
-      "description": "hk-pkl comes from the hk-pkl preset's custom manager, so it needs matching by name",
-      "matchDepNames": [
-        "hk-pkl"
       ],
       "matchUpdateTypes": [
         "patch"
