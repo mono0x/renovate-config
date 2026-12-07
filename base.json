@@ -77,6 +77,7 @@
         "mise"
       ],
       "matchUpdateTypes": [
+        "minor",
         "patch"
       ],
       "groupName": "mise tools"
